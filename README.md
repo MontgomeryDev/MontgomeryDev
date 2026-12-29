@@ -1,16 +1,32 @@
-## Hi there 👋
+Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif) My name is Dillon Montgomery
+==========================================================================================================================================
 
-<!--
-**MontgomeryDev/MontgomeryDev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Engineer
+-----------------
 
-Here are some ideas to get you started:
+I'm Dillon Montgomery, a passionate Front-End Developer and IT professional based in Pensacola, Florida. I hold a Bachelor of Science in Information Technology from Southern New Hampshire University and bring over five years of professional IT experience, along with CompTIA Security+, Dell Certified Technician, and Google IT Support certifications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My background in enterprise technical support, networking, system administration, and cybersecurity has given me a strong foundation in problem-solving, analytical thinking, and troubleshooting complex technical challenges. I'm now applying that experience to software development, with a particular focus on building modern, responsive, accessible, and user-friendly web applications.
+
+I enjoy working with HTML, CSS, JavaScript, React, and REST APIs to transform ideas and designs into functional digital experiences. My development experience includes dynamic data rendering, API integration, asynchronous programming, reusable React components, responsive layouts, client-side routing, skeleton loading states, filtering, sorting, and state management. I'm also expanding my knowledge of backend development through Node.js, Express, PostgreSQL, and database management.
+
+I've worked on several web development projects, including an NFT marketplace, a movie search application, a book summarization platform, and an AI-powered skin analysis interface. Each project has challenged me to improve my understanding of software architecture, performance optimization, debugging, and clean, maintainable code.
+
+Beyond web development, I have experience with Active Directory, Windows Server, Cisco networking, virtualization, cloud computing, ServiceNow, and cybersecurity fundamentals. This diverse technical background allows me to approach development with an appreciation for security, reliability, scalability, and the overall user experience.
+
+I'm a lifelong learner who believes that the best way to grow as a developer is through hands-on experience, collaboration, and consistently challenging myself. I'm particularly interested in expanding my expertise in React, Next.js, TypeScript, full-stack development, and modern software engineering practices.
+
+My goal is to build meaningful digital solutions that solve real-world problems while continuing to grow into a well-rounded software engineer. I'm currently open to front-end development opportunities, freelance projects, professional collaborations, and opportunities to contribute to innovative development teams.
+
+When I'm not coding, I'm exploring emerging technologies, strengthening my technical skills, and finding new ways to turn creative ideas into reality.
+
+* 🌍  I'm based in United States
+* ✉️  You can contact me at [drmontgomery89@gmail.com](mailto:drmontgomery89@gmail.com)
+
+<p align="left">
+<a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/git-colored.svg" alt="Git" title="Git" width="36" height="36" /></a><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg" alt="JavaScript" title="JavaScript" width="36" height="36" /></a><a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/typescript-colored.svg" alt="TypeScript" title="TypeScript" width="36" height="36" /></a><a href="https://code.visualstudio.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/visualstudiocode-colored.svg" alt="VS Code" title="VS Code" width="36" height="36" /></a><a href="https://nodejs.org/en/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nodejs-colored.svg" alt="NodeJS" title="NodeJS" width="36" height="36" /></a><a href="https://expressjs.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/express-colored-dark.svg" alt="Express" title="Express" width="36" height="36" /></a><a href="https://www.postgresql.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/postgresql-colored.svg" alt="PostgreSQL" title="PostgreSQL" width="36" height="36" /></a><a href="https://firebase.google.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/firebase-colored.svg" alt="Firebase" title="Firebase" width="36" height="36" /></a><a href="https://www.figma.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/figma-colored.svg" alt="Figma" title="Figma" width="36" height="36" /></a>
+</p>
+
+### Socials
+
+<p align="left"> <a href="https://www.github.com/MontgomeryDev" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" alt="GitHub" title="GitHub" /> </picture> </a> <a href="https://www.linkedin.com/in/dillon-montgomery-b28995183/" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" alt="LinkedIn" title="LinkedIn" /> </picture> </a> <a href="https://discord.com/users/beldin4154" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/discord-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/discord.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/discord.svg" width="32" height="32" alt="Discord" title="Discord" /> </picture> </a></p>
