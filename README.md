@@ -20,6 +20,9 @@ My goal is to build meaningful digital solutions that solve real-world problems 
 
 When I'm not coding, I'm exploring emerging technologies, strengthening my technical skills, and finding new ways to turn creative ideas into reality.
 
+- [Summarist](https://github.com/MontgomeryDev/summarist): Next.js book discovery with debounced search, Firebase authentication, and Stripe sandbox subscriptions.
+- [Skinstric](https://github.com/MontgomeryDev/skinstric): Responsive Next.js skin analysis interface with camera capture and image preview.
+
 * 🌍  I'm based in United States
 * ✉️  You can contact me at [drmontgomery89@gmail.com](mailto:drmontgomery89@gmail.com)
 
